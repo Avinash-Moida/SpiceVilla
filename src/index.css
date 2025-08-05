@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'Inter', sans-serif;
+  }
+  
+  .font-serif {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .text-golden-400 {
+    color: #D4AF37;
+  }
+  
+  .text-golden-500 {
+    color: #B8860B;
+  }
+  
+  .bg-golden-400 {
+    background-color: #D4AF37;
+  }
+  
+  .bg-golden-500 {
+    background-color: #B8860B;
+  }
+  
+  .bg-golden-600 {
+    background-color: #9A7B0A;
+  }
+  
+  .border-golden-400 {
+    border-color: #D4AF37;
+  }
+  
+  .hover\:bg-golden-500:hover {
+    background-color: #B8860B;
+  }
+  
+  .hover\:bg-golden-600:hover {
+    background-color: #9A7B0A;
+  }
+  
+  .hover\:text-golden-400:hover {
+    color: #D4AF37;
+  }
+  
+  .focus\:border-golden-400:focus {
+    border-color: #D4AF37;
+  }
+  
+  .animate-fade-in {
+    animation: fadeIn 1s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1c1917;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8860B;
+}
+
+/* Smooth transitions for all interactive elements */
+* {
+  transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, transform 0.3s ease, opacity 0.3s ease;
+}
